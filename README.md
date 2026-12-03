@@ -48,6 +48,12 @@ Or run everything containerized: `docker compose --profile full up --build`.
 Demo accounts after seeding: `admin@air.local` / `listener@air.local` / `artist@air.local`
 (password `password123` for all — dev only).
 
+## Screenshots
+
+![Album page with the player bar](docs/screenshots/03-album-now-playing.png)
+
+More in [docs/screenshots](docs/screenshots/README.md).
+
 ## Documentation
 
 - [Architecture](docs/architecture.md) — services, data flow, diagrams
@@ -57,6 +63,7 @@ Demo accounts after seeding: `admin@air.local` / `listener@air.local` / `artist@
 - [Deployment guide](docs/deployment.md)
 - [Environment variables](docs/environment.md)
 - [Onboarding](docs/onboarding.md)
+- [Security review](docs/security-review.md)
 
 ## License
 
